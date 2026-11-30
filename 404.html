@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found | AutoBlog</title>
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#0d0d0d">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;display=swap">
+    <link rel="stylesheet" href="css/styles.css">
+    <script>document.documentElement.classList.add('js');</script>
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <a class="logo" href="index.html">Auto<span>Blog</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">☰</button>
+        <nav id="site-nav" class="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cars.html">Cars</a></li>
+                <li><a href="maintenance.html">Maintenance</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" class="container error-page">
+        <div>
+            <p class="error-code" aria-hidden="true">404</p>
+            <h1>Looks like you took a wrong turn</h1>
+            <p class="lead">The page you're looking for doesn't exist or has been moved.</p>
+            <div class="actions">
+                <a class="btn" href="index.html">Back to Home</a>
+                <a class="btn btn-outline" href="reviews.html">Browse reviews</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>© <span id="year">2025</span> AutoBlog. All rights reserved.</p>
+    </footer>
+</body>
+</html>

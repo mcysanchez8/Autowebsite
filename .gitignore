@@ -1,0 +1,14 @@
+# Archives and backups
+*.zip
+*.rar
+*.7z
+*-backup*/
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files from tools/prepare-images.ps1
+*.tmp

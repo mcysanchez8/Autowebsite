@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto News | AutoBlog</title>
+    <meta name="description" content="The latest automotive headlines from Volkswagen, Lexus, Land Rover, Tesla, Porsche and BMW.">
+    <meta name="theme-color" content="#0d0d0d">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="AutoBlog">
+    <meta property="og:title" content="Auto News | AutoBlog">
+    <meta property="og:description" content="The latest automotive headlines from Volkswagen, Lexus, Land Rover, Tesla, Porsche and BMW.">
+    <meta property="og:url" content="https://mcysanchez8.github.io/autowebsite/news.html">
+    <meta property="og:image" content="https://mcysanchez8.github.io/autowebsite/images/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="AutoBlog: car reviews, maintenance tips and auto news">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;display=swap">
+    <link rel="stylesheet" href="css/styles.css">
+    <script>document.documentElement.classList.add('js');</script>
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <a class="logo" href="index.html">Auto<span>Blog</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">☰</button>
+        <nav id="site-nav" class="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cars.html">Cars</a></li>
+                <li><a href="maintenance.html">Maintenance</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="news.html" aria-current="page">News</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <div class="container page-intro">
+            <h1>Latest Auto News</h1>
+            <p class="lead">Headlines from across the automotive industry.</p>
+        </div>
+
+        <section class="section">
+            <div class="container grid">
+                <article class="card">
+                    <img src="images/volkswagen.jpg" alt="Volkswagen car" width="318" height="159" loading="lazy">
+                    <div class="card-body">
+                        <span class="tag">Industry</span>
+                        <h2>Volkswagen's manufacturing facilities prepare for production cuts</h2>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="images/lexus.jpg" alt="2025 Lexus LX 700h SUV" width="300" height="168" loading="lazy">
+                    <div class="card-body">
+                        <span class="tag">First look</span>
+                        <h2>2025 Lexus LX 700h: 4 reasons to love it, 2 reasons to think twice</h2>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="images/land-rover.jpg" alt="2025 Land Rover Defender 90" width="276" height="183" loading="lazy">
+                    <div class="card-body">
+                        <span class="tag">First look</span>
+                        <h2>2025 Land Rover Defender 90: 4 reasons to love it, 2 reasons to think twice</h2>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="images/tesla.jpg" alt="Tesla electric vehicle" width="259" height="194" loading="lazy">
+                    <div class="card-body">
+                        <span class="tag">Electric</span>
+                        <h2>Tesla announces new battery technology for the Cybertruck</h2>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="images/porsche.jpg" alt="Porsche sports car" width="296" height="171" loading="lazy">
+                    <div class="card-body">
+                        <span class="tag">Electric</span>
+                        <h2>Porsche unveils its next-gen electric sports car</h2>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="images/bmw.jpg" alt="BMW car" width="299" height="168" loading="lazy">
+                    <div class="card-body">
+                        <span class="tag">Hybrid</span>
+                        <h2>BMW teases a powerful hybrid model for 2026</h2>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="btn footer-back" href="reviews.html">← Back</a>
+        <p>© <span id="year">2025</span> AutoBlog. All rights reserved.</p>
+        <a class="btn footer-next" href="about.html">Next →</a>
+    </footer>
+</body>
+</html>
